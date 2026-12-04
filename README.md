@@ -23,7 +23,7 @@ A strategy framework for researching DeFi interactions (swap, provide liquidity,
 ```bash
 git clone https://github.com/zhunai347890/defi-automation.git
 cd defi-automation
-python src/automation.py --demo
+python src/defi_automation.py --demo
 ```
 
 ## Configuration
